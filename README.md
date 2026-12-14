@@ -176,6 +176,9 @@ An AI-assisted, location-aware and offline-first disaster response platform conn
 <a href="https://github.com/saurabhkumarjha05/Sahayta-Setu_Final">
   <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github"/>
 </a>
+<a href="https://sahayta-setu-final-rcpo.onrender.com/">
+  <img src="https://img.shields.io/badge/Live_Demo-7B2CF5?style=for-the-badge"/>
+</a>
 
 </td>
 <td width="50%" valign="top">
